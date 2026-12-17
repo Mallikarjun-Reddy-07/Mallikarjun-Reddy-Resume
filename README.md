@@ -1,39 +1,20 @@
-# Mallikarjun Reddy N. B. — Resume
+Mallikarjun Reddy - Resume
 
-Java Full Stack Developer with hands-on experience building secure and scalable web applications using Java, Spring Boot, REST APIs, JWT Authentication, Hibernate, JDBC, MySQL, HTML, CSS, and JavaScript.
+Java Full Stack Developer (B.E. Computer Science, 2026) based in Bangalore, India. Looking for an entry-level Java Backend / Full Stack Developer role.
 
-## Resume
+Resume: Mallikarjun_Reddy_Java_Developer_Resume.pdf
 
-📄 **[View Resume](./RESUME.md)**
-
-## Technical Skills
-
-- **Languages:** Java, SQL, JavaScript
-- **Backend:** Spring Boot, REST APIs, JWT Authentication, Hibernate, JDBC
-- **Frontend:** HTML, CSS, JavaScript
-- **Database:** MySQL
-- **Tools:** Git, GitHub, Postman, VS Code, Eclipse, MySQL Workbench
-- **Core Areas:** Backend Development, API Development, Authentication, Validation, Exception Handling, Database Design, Debugging, Layered Architecture, Data Structures & Algorithms
-
-## Experience
-
-- Java Full Stack Developer Intern — QSpiders
-- Web Development Intern — Zidio Development
-- Frontend Developer Intern — Cognifyz Technologies
-
-## Featured Projects
-
-- **eBanking System** — Spring Boot, MySQL, JWT
-- **Employee Management System** — Spring Boot, Spring Security, JWT
-- **AI Trip Planner** — Streamlit, SerpAPI, Firebase
-- **Python Code Explainer** — Python Backend, Frontend
-- **Weather Application** — HTML, CSS, JavaScript, OpenWeather API
-
-## Connect
-
-- **LinkedIn:** https://linkedin.com/in/mallikarjunr2004
-- **GitHub:** https://github.com/MallikarjunReddy07
-
----
-
-Open to opportunities in **Java Full Stack Development, Java Backend Development, and Java Development**.
+Tech Stack
+Area	Skills
+Languages	Java, SQL, JavaScript
+Backend	Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, JDBC, REST APIs, JWT, Swagger/OpenAPI, Pagination, Microservices
+Frontend	HTML, CSS, JavaScript, React.js (in progress)
+Database	MySQL
+Tools	Git, GitHub, Maven, Postman, Eclipse, VS Code, MySQL Workbench
+Featured Projects
+eBanking System: secure banking backend with JWT authentication, fund transfers and transaction validation (Spring Boot, MySQL).
+Employee Management System: CRUD APIs with role-based authorization, pagination and Swagger documentation (Spring Boot, Spring Security, JWT).
+Contact
+Email: reddymallikarjunreddy87@gmail.com
+LinkedIn: linkedin.com/in/mallikarjunr2004
+GitHub: Mallikarjun-Reddy-07
